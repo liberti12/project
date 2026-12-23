@@ -1,0 +1,10 @@
+.venv/
+.venv_gpu/
+.venv_new/
+__pycache__/
+*.pyc
+sam2.1_hiera_large.pt
+runs/
+output/*.cache
+*.cache
+output/

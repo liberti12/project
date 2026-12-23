@@ -1,0 +1,5 @@
+path: D:/YOLOv8/burrs_dataset
+train: images/train
+val: images/val
+names:
+  0: burrs
